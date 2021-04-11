@@ -1,0 +1,1 @@
+Final projemde şimdilik kedi ve köpek olmak üzere kullanıcının sahip olduğu evcil hayvanının yaşına göre yaptırması gerektiği aşılar, aşıların bilgileri, yan etkileri, mama önerileri ve evcil hayvanına daha iyi nasıl bakabileceğine dair önerilerin olduğu bilgilendirici bir program yapıyorum.
